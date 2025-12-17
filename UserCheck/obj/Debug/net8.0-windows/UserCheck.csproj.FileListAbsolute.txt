@@ -1,0 +1,37 @@
+D:\C# lesson\UserCheck\UserCheck\bin\Debug\net8.0-windows\UserCheck.exe
+D:\C# lesson\UserCheck\UserCheck\bin\Debug\net8.0-windows\UserCheck.deps.json
+D:\C# lesson\UserCheck\UserCheck\bin\Debug\net8.0-windows\UserCheck.runtimeconfig.json
+D:\C# lesson\UserCheck\UserCheck\bin\Debug\net8.0-windows\UserCheck.dll
+D:\C# lesson\UserCheck\UserCheck\bin\Debug\net8.0-windows\UserCheck.pdb
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form1.resources
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.csproj.GenerateResource.cache
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.AssemblyInfoInputs.cache
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.AssemblyInfo.cs
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.csproj.CoreCompileInputs.cache
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.dll
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\refint\UserCheck.dll
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.pdb
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.genruntimeconfig.cache
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\ref\UserCheck.dll
+D:\C# lesson\UserCheck\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form2.resources
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\bin\Debug\net8.0-windows\UserCheck.exe
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\bin\Debug\net8.0-windows\UserCheck.deps.json
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\bin\Debug\net8.0-windows\UserCheck.runtimeconfig.json
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\bin\Debug\net8.0-windows\UserCheck.dll
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\bin\Debug\net8.0-windows\UserCheck.pdb
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form1.resources
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form2.resources
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form3.resources
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.csproj.GenerateResource.cache
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.AssemblyInfoInputs.cache
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.AssemblyInfo.cs
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.csproj.CoreCompileInputs.cache
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.sourcelink.json
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.dll
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\refint\UserCheck.dll
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.pdb
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.genruntimeconfig.cache
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\ref\UserCheck.dll
+C:\Users\ryhme\OneDrive\Desktop\ff\UserCheck\obj\Debug\net8.0-windows\UserCheck.Form4.resources
